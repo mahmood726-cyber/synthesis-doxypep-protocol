@@ -1,6 +1,8 @@
+Current specification: [protocol v2.2](PROTOCOL-v2.2.md) with [amendment v2.3](AMENDMENT-v2.3.md). The amendment adds conservative source-linked retention and discloses its timing during AI screening.
+
 # SYNTHESIS–DOXYPEP protocol
 
-The current protocol is [version 2.2](PROTOCOL-v2.2.md), dated 8 December 2026. It specifies PubMed and ClinicalTrials.gov discovery (with AACT available as an alternative ClinicalTrials.gov data route), linked-source reconciliation, and independent human verification.
+The base protocol is [version 2.2](PROTOCOL-v2.2.md), dated 8 December 2026. It specifies PubMed and ClinicalTrials.gov discovery (with AACT available as an alternative ClinicalTrials.gov data route), linked-source reconciliation, and independent human verification.
 
 The principal questions concern absolute resistant gonococcal infection burden under randomised DoxyPEP assignment and reproducibility of a published molecular exposure threshold. Analyses depend on data availability, valid denominators and human verification.
 
