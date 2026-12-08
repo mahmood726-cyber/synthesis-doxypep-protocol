@@ -9,3 +9,7 @@
 The latest version controls. Historical v2.0 statements about Embase/CENTRAL, external registration or broader search comparisons do not apply to v2.1. Version 2.1 does not assert that the reduced search is as sensitive as a comprehensive search.
 
 The exact molecular primary scale and eligibility for alternative models must be fixed in a further dated methodological specification before those models are run. An observed result must not be used to select a preferred analysis without disclosure.
+
+## Version 2.2 — 8 December 2026
+
+User-approved fast screening: two frozen model passes; dual score below 25 for AI exclusion; 50 randomly sampled dual exclusions mixed into both human queues; full-set fallback on a benchmark miss or an eligible audit miss. Preserve secondary reports and blind initial human extraction; distinguish conditional agreement from whole-search accuracy. Adopt GLP-1 one-card navigation, keyboard actions and auto-advance. Chosen after source retrieval and workload planning but before AI screening or any human response. Detailed timing and limitations appear in sections 7, 39 and 42 of v2.2.
