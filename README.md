@@ -1,0 +1,20 @@
+# SYNTHESIS–DOXYPEP protocol
+
+The current protocol is [version 2.1](PROTOCOL-v2.1.md), dated 8 December 2026. It specifies PubMed and ClinicalTrials.gov discovery (with AACT available as an alternative ClinicalTrials.gov data route), linked-source reconciliation, and independent human verification.
+
+The principal questions concern absolute resistant gonococcal infection burden under randomised DoxyPEP assignment and reproducibility of a published molecular exposure threshold. Analyses depend on data availability, valid denominators and human verification.
+
+This repository contains protocol documentation only. It does not contain a completed review, participant-level datasets, source documents, screening answers or unpublished analyses. No PROSPERO/OSF registration is claimed. A public Git commit provides versioned documentation; it is not an independently immutable registration.
+
+## Versions and timing
+
+- [Version 2.0](PROTOCOL-v2.0.md) preserves the earlier proposal. Its broader search and registration plan are superseded.
+- [Version 2.1](PROTOCOL-v2.1.md) is the controlling protocol. Section 42 discloses work and knowledge preceding this timestamp.
+- [Amendments](AMENDMENTS.md) records the reason and timing of changes.
+- [File checksums](protocol-sha256.json) identify the protocol bytes.
+
+Cite the exact commit permalink for version 2.1 rather than a mutable branch URL. Future changes will be new dated commits; published history will not deliberately be rewritten.
+
+## Status
+
+Protocol publication does not establish methodological approval, complete searching, verified results, journal readiness or external validation of the Synthesis workflow. The two-source search has explicit coverage limitations. New substantive modelling is subject to the prespecified feasibility and verification conditions.
