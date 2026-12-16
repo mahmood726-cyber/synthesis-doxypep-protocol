@@ -23,3 +23,13 @@ Cite the exact commit permalink for version 2.2 rather than a mutable branch URL
 Protocol publication does not establish methodological approval, complete searching, verified results, journal readiness or external validation of the Synthesis workflow. The two-source search has explicit coverage limitations. New substantive modelling is subject to the prespecified feasibility and verification conditions.
 
 Frozen scoring instructions: [prompt A](SCREENING-PROMPT-A-v2.2.md) and [prompt B](SCREENING-PROMPT-B-v2.2.md). The fast-screening audit is a safeguard, not proof of comprehensive search sensitivity.
+
+<!-- journal-issue1:start -->
+## Journal paper(s) from this project
+
+This project has journal paper work in [journal-issue1/](journal-issue1/README.md). Read it before starting new analysis or writing. Nothing is peer reviewed or accepted. Status on 16 December 2026:
+
+- `11-doxypep-protocol`: REVISED, not gate-passed
+
+Portfolio target: 40 papers at PMC flagship quality.
+<!-- journal-issue1:end -->
