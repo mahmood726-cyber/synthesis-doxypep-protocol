@@ -1,0 +1,56 @@
+{
+  "n": 60,
+  "arm_counts": {
+    "DP": 38,
+    "SOC": 22
+  },
+  "above_published_breakpoint": 10,
+  "exposure_range": [
+    0,
+    200
+  ],
+  "dna_month6": {
+    "n": 69,
+    "above_published_breakpoint": 11,
+    "rho_dose_relative": 0.161693724092169,
+    "rho_dose_mass": 0.1186456349963
+  },
+  "simulation": {
+    "type": "SYNTHETIC CONDITIONAL CALIBRATION",
+    "noise_sd": 0.85740903001015,
+    "results": [
+      {
+        "scenario": "Null",
+        "replicates": 1000,
+        "failed": 0,
+        "hinge_selection_fraction": 0.058,
+        "mcse": 0.00739161687318817,
+        "criterion": "AIC(linear) - AIC(estimated hinge) >= 2"
+      },
+      {
+        "scenario": "Linear",
+        "replicates": 1000,
+        "failed": 0,
+        "hinge_selection_fraction": 0.058,
+        "mcse": 0.00739161687318817,
+        "criterion": "AIC(linear) - AIC(estimated hinge) >= 2"
+      },
+      {
+        "scenario": "Smooth",
+        "replicates": 1000,
+        "failed": 0,
+        "hinge_selection_fraction": 0.981,
+        "mcse": 0.00431729081716764,
+        "criterion": "AIC(linear) - AIC(estimated hinge) >= 2"
+      },
+      {
+        "scenario": "Hinge",
+        "replicates": 1000,
+        "failed": 0,
+        "hinge_selection_fraction": 0.775,
+        "mcse": 0.0132051126462443,
+        "criterion": "AIC(linear) - AIC(estimated hinge) >= 2"
+      }
+    ]
+  }
+}

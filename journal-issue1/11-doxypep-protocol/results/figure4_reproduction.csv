@@ -1,0 +1,5 @@
+"extraction_id","panel","modality","outcome","samples","participants","rho","p_value","published_rho","published_p","rho_matches_display","p_matches_display","warning"
+"chu_fig4_a","a","DNA","richness",127,89,0.0272249976015102,0.761255183438848,0.027,0.76,TRUE,TRUE,"cannot compute exact p-value with ties"
+"chu_fig4_b","b","DNA","proportion",127,89,0.231063234841841,0.00895746802157948,0.23,0.009,TRUE,TRUE,"cannot compute exact p-value with ties"
+"chu_fig4_c","c","RNA","richness",86,70,0.388472246933398,0.000218931583273894,0.39,0.00022,TRUE,TRUE,"cannot compute exact p-value with ties"
+"chu_fig4_d","d","RNA","proportion",86,70,0.551596072112803,3.70531884800487e-08,0.55,3.7e-08,TRUE,TRUE,"cannot compute exact p-value with ties"

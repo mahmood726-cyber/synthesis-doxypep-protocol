@@ -1,0 +1,85 @@
+{
+  "protocol_commit": "1b81090d2c89861fa3d6859ae2c9f155a05472f2",
+  "protocol_commit_utc": "2026-12-08T16:50:42Z",
+  "completed_batch_receipts": {
+    "A": 30,
+    "B": 30
+  },
+  "full_input_text_preserved": true,
+  "prompt_freeze_preceded_calls": true,
+  "blind_packet_contains_no_model_answers": true,
+  "nonstandard_batches_preserved": [
+    {
+      "pass": "A",
+      "batch": 13,
+      "error": "Wrong number of model rows"
+    },
+    {
+      "pass": "A",
+      "batch": 18,
+      "error": "Uncertainty must be retained"
+    },
+    {
+      "pass": "A",
+      "batch": 19,
+      "error": "Uncertainty must be retained"
+    },
+    {
+      "pass": "A",
+      "batch": 20,
+      "error": "Uncertainty must be retained"
+    },
+    {
+      "pass": "A",
+      "batch": 21,
+      "error": "Uncertainty must be retained"
+    },
+    {
+      "pass": "A",
+      "batch": 24,
+      "error": "Uncertainty must be retained"
+    },
+    {
+      "pass": "A",
+      "batch": 30,
+      "error": "Wrong number of model rows"
+    },
+    {
+      "pass": "B",
+      "batch": 3,
+      "error": "Uncertainty must be retained"
+    },
+    {
+      "pass": "B",
+      "batch": 16,
+      "error": "Uncertainty must be retained"
+    },
+    {
+      "pass": "B",
+      "batch": 18,
+      "error": "Uncertainty must be retained"
+    },
+    {
+      "pass": "B",
+      "batch": 19,
+      "error": "Uncertainty must be retained"
+    },
+    {
+      "pass": "B",
+      "batch": 20,
+      "error": "Uncertainty must be retained"
+    },
+    {
+      "pass": "B",
+      "batch": 22,
+      "error": "Uncertainty must be retained"
+    },
+    {
+      "pass": "B",
+      "batch": 29,
+      "error": "Wrong number of model rows"
+    }
+  ],
+  "human_response_count": 0,
+  "status": "PASS for available receipts; pass completeness is reported separately"
+}

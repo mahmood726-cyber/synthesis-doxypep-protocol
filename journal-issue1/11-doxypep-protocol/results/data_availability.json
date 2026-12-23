@@ -1,0 +1,214 @@
+{
+  "status": "COMPLETED — HUMAN VERIFICATION PENDING",
+  "stage": "schema and feasibility audit; no novel analysis",
+  "source_commit": "f6adff7f36cfa835ba68a5ee2e6f1b7c5a15c2d1",
+  "sample_rows": 213,
+  "unique_participants": 99,
+  "metadata_rows": 159,
+  "metadata_unique_participants": 99,
+  "gene_rows": 8005,
+  "by_modality": {
+    "DNA": {
+      "samples": 127,
+      "participants": 89,
+      "counts": [
+        {
+          "arm": "DP",
+          "visitcode": "Day 0",
+          "samples": 37
+        },
+        {
+          "arm": "SOC",
+          "visitcode": "Day 0",
+          "samples": 21
+        },
+        {
+          "arm": "DP",
+          "visitcode": "Month 6",
+          "samples": 43
+        },
+        {
+          "arm": "SOC",
+          "visitcode": "Month 6",
+          "samples": 26
+        }
+      ],
+      "visits": ["Day 0", "Month 6"],
+      "paired_participants": 38,
+      "exposure_missing": 0,
+      "exposure_range": [0, 200],
+      "ercc_missing": 0,
+      "ercc_nonpositive": 0,
+      "expression_missing": 0
+    },
+    "RNA": {
+      "samples": 86,
+      "participants": 70,
+      "counts": [
+        {
+          "arm": "DP",
+          "visitcode": "Day 0",
+          "samples": 17
+        },
+        {
+          "arm": "SOC",
+          "visitcode": "Day 0",
+          "samples": 9
+        },
+        {
+          "arm": "DP",
+          "visitcode": "Month 6",
+          "samples": 38
+        },
+        {
+          "arm": "SOC",
+          "visitcode": "Month 6",
+          "samples": 22
+        }
+      ],
+      "visits": ["Day 0", "Month 6"],
+      "paired_participants": 16,
+      "exposure_missing": 0,
+      "exposure_range": [0, 200],
+      "ercc_missing": 0,
+      "ercc_nonpositive": 0,
+      "expression_missing": 0
+    }
+  },
+  "sample_columns": ["sample_name", "arm", "visitcode", "ptid", "Quinolone", "Cephalosporin", "Tetracycline", "Clindamycin", "Penicillin", "Vancomycin", "Azithromycin", "total_reads", "total_ercc_reads", "seq", "sum_AMR_mass", "sum_AMR_mass_tet", "sum_AMR_mass_tet_plus", "sum_tet_AMR_mass_perc", "SDI_AMR_dpm", "paired", "num_tet", "doxy_comb"],
+  "metadata_columns": ["seq", "ptid", "arm", "hivstatus", "age", "raceeth", "cd4_avail", "cd4_d0", "sample_pc", "num_samples", "DNA", "RNA"],
+  "gene_columns": ["sample_name", "InternalID", "total_reads", "total_ercc_reads", "compression_ratio", "batch", "seq", "barcode", "ptid", "visitdate", "visitcode_old", "day0date", "visitcode", "gene_name", "gene_family", "drug_class", "resistance_mechanism", "model_type", "num_contigs", "cutoff", "contig_coverage_breadth", "contig_percent_id", "contig_species", "num_reads", "read_coverage_breadth", "depth", "read_species", "amr_total_reads", "rpm", "dpm", "orig_sample_name", "aro_accession", "high_level_drug_class", "read_gene_id", "mech_efflux", "mech_influx", "mech_abxinact", "mech_targalt", "mech_num", "amr_yn", "amr_AGly", "amr_Phe", "amr_Bla", "amr_Flq", "amr_Fcyn", "amr_Glyco", "amr_Mls", "amr_Nfn", "amr_Oxa", "amr_Rif", "amr_Sulf", "amr_Mcr", "amr_Tet", "amr_class_num", "abx_class", "Tet_class", "expected_bg_count", "p_val", "p_adj", "bact_reads", "AMR_mass", "bact_mass", "all_mass", "arm", "hivstatus", "age", "race", "ethnicity", "income", "education", "livingsituation", "raceeth", "Quinolone", "Cephalosporin", "Tetracycline", "Clindamycin", "Penicillin", "Vancomycin", "Azithromycin", "abx_classnum", "abx_days", "abx_courses", "abx_yn", "doxy_tot", "sexpartners_3mo", "receptiveanal_flag", "gc_rect", "ct_rect", "gcct_rect", "cd4_avail", "cd4_d0", "viralload_d0", "doxy_comb", "doxy_cat", "sample_pc", "Tet_plus", "Tet", "num_AMR", "sum_dpm", "sum_AMR_mass", "num_tet", "num_tet_plus", "sum_dpm_tet", "sum_AMR_mass_tet", "sum_dpm_tet_plus", "sum_AMR_mass_tet_plus", "AMR_yn", "abx_tet", "abx_tet_plus", "num_nottet", "SDI_abx_class", "SDI_AMR_mass", "SDI_AMR_dpm", "SDI_tet_class", "SDI_tet_plus_class", "dpm_perc", "AMR_mass_perc", "bact_mass_perc", "sum_tet_dpm_perc", "sum_tet_AMR_mass_perc", "sum_tet_bact_mass_perc", "sum_tet_all_mass_perc", "sum_tet_plus_dpm_perc", "sum_tet_plus_AMR_mass_perc", "sum_tet_plus_bact_mass_perc", "num_samples", "paired"],
+  "availability": [
+    {
+      "field": "ptid",
+      "in_sample": true,
+      "in_metadata": true,
+      "in_gene_data": true,
+      "missing_gene": 8
+    },
+    {
+      "field": "sample_name",
+      "in_sample": true,
+      "in_metadata": false,
+      "in_gene_data": true,
+      "missing_gene": 0
+    },
+    {
+      "field": "seq",
+      "in_sample": true,
+      "in_metadata": true,
+      "in_gene_data": true,
+      "missing_gene": 0
+    },
+    {
+      "field": "arm",
+      "in_sample": true,
+      "in_metadata": true,
+      "in_gene_data": true,
+      "missing_gene": 8
+    },
+    {
+      "field": "visitcode",
+      "in_sample": true,
+      "in_metadata": false,
+      "in_gene_data": true,
+      "missing_gene": 8
+    },
+    {
+      "field": "doxy_comb",
+      "in_sample": true,
+      "in_metadata": false,
+      "in_gene_data": true,
+      "missing_gene": 8
+    },
+    {
+      "field": "doxy_tot",
+      "in_sample": false,
+      "in_metadata": false,
+      "in_gene_data": true,
+      "missing_gene": 8
+    },
+    {
+      "field": "total_ercc_reads",
+      "in_sample": true,
+      "in_metadata": false,
+      "in_gene_data": true,
+      "missing_gene": 0
+    },
+    {
+      "field": "num_reads",
+      "in_sample": false,
+      "in_metadata": false,
+      "in_gene_data": true,
+      "missing_gene": 14
+    },
+    {
+      "field": "AMR_mass",
+      "in_sample": false,
+      "in_metadata": false,
+      "in_gene_data": true,
+      "missing_gene": 0
+    },
+    {
+      "field": "sum_AMR_mass_tet",
+      "in_sample": true,
+      "in_metadata": false,
+      "in_gene_data": true,
+      "missing_gene": 0
+    },
+    {
+      "field": "gc_rect",
+      "in_sample": false,
+      "in_metadata": false,
+      "in_gene_data": true,
+      "missing_gene": 8
+    },
+    {
+      "field": "ct_rect",
+      "in_sample": false,
+      "in_metadata": false,
+      "in_gene_data": true,
+      "missing_gene": 8
+    },
+    {
+      "field": "abx_days",
+      "in_sample": false,
+      "in_metadata": false,
+      "in_gene_data": true,
+      "missing_gene": 8
+    },
+    {
+      "field": "abx_courses",
+      "in_sample": false,
+      "in_metadata": false,
+      "in_gene_data": true,
+      "missing_gene": 8
+    },
+    {
+      "field": "sexpartners_3mo",
+      "in_sample": false,
+      "in_metadata": false,
+      "in_gene_data": true,
+      "missing_gene": 8
+    },
+    {
+      "field": "age",
+      "in_sample": false,
+      "in_metadata": true,
+      "in_gene_data": true,
+      "missing_gene": 8
+    },
+    {
+      "field": "hivstatus",
+      "in_sample": false,
+      "in_metadata": true,
+      "in_gene_data": true,
+      "missing_gene": 8
+    }
+  ],
+  "proportion_recalculation": {
+    "rows_checked": 207,
+    "max_absolute_difference": 4.91302916998393e-05
+  },
+  "notes": ["QC-filtered public data do not represent every randomised participant.", "Presence of a variable is not validation of its definition or completeness.", "Rectal GC variables alone do not establish longitudinal resistant gonococcal episodes.", "No public repository licence file was present in the pinned tree; upstream files remain local and excluded from Git.", "The original paper is CC BY 4.0; file-level reuse permissions still require their own record."]
+}

@@ -1,0 +1,62 @@
+{
+  "total_source_records": 2904,
+  "valid_pass_A": 2888,
+  "valid_pass_B": 2889,
+  "model_retained_union": 261,
+  "linkage_added": 4,
+  "retained_union": 265,
+  "audit_sample": 50,
+  "human_screening_tasks": 315,
+  "full_set_fallback": false,
+  "benchmark_miss_count": 0,
+  "model_only_benchmark_miss_count": 0,
+  "models": {
+    "A": [
+      "claude-sonnet-5-5"
+    ],
+    "B": [
+      "claude-sonnet-5-5"
+    ]
+  },
+  "benchmark_exclusion_counts_by_pass": {
+    "A": 0,
+    "B": 0
+  },
+  "benchmark_invalid_counts_by_pass": {
+    "A": 0,
+    "B": 0
+  },
+  "workflow_version": "2.3",
+  "source_validated_edges": 43,
+  "status": "COMPLETED — HUMAN VERIFICATION PENDING",
+  "measured_human_time": null,
+  "screening_by_source": {
+    "PubMed record": 276,
+    "ClinicalTrials.gov record": 39
+  },
+  "actual_data_cards_ready": 4,
+  "numeric_fields_ready": 8,
+  "planned_core_data_cards": [
+    40,
+    60
+  ],
+  "screening_minutes_planning_only": [
+    78.75,
+    105.0
+  ],
+  "core_data_checking_minutes_planning_only": [
+    40,
+    90
+  ],
+  "combined_hours_planning_only": [
+    1.9791666666666667,
+    3.25
+  ],
+  "excluded_time": [
+    "Full-text eligibility",
+    "Formal RoB 2",
+    "Adjudication",
+    "Final manuscript review"
+  ],
+  "known_item_rescue": "Model-only benchmark misses are preserved separately; source-validated linkage can retain these records."
+}

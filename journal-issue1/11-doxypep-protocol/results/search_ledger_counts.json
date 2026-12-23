@@ -1,0 +1,15 @@
+{
+  "input_ledger_records": 2904,
+  "input_ledger_by_prefix": {
+    "PMID": 2407,
+    "CTGOV": 497
+  },
+  "input_ledger_unique_ids": 2904,
+  "pubmed_records_file": 2407,
+  "ctgov_records_file": 497,
+  "packet_screening_tasks_by_prefix": {
+    "PMID": 276,
+    "CTGOV": 39
+  },
+  "note": "ctgov_records_file counts records after the working folder's deduplication; the 489 for the term 'doxycycline' alone is a registry re-run count and is not in this ledger."
+}

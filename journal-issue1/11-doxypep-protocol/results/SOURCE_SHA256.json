@@ -1,0 +1,16 @@
+{
+  "note": "SHA-256 of the external source files the files in this folder were taken from (path relative to the local working folder, which is not public).",
+  "sources": {
+    "results/actual-screening-workload.json": "6a59f0176093db4d7d1ea1012ba8942e9c96ec39e86e7a1b79e6665667c83eba",
+    "results/data_availability.json": "29531439ad14b48d524f222841a976e29a042374e28484de629d8428fcafdbee",
+    "results/figure4_reproduction.csv": "439a816f46cb1d336e8ec3cfca0cb230f3bb5bdffbbc91937b468871f91aad9f",
+    "results/meeting/amr_conditional.json": "d954991bf6169ed476ebbf0ac0788eb876e7039b444f1427c7a073d8eb696ef1",
+    "results/meeting/cross_validation.csv": "c71320c60ff63a394094f028da8bc6af1ae677db7f6958bf562f34446ea827ec",
+    "results/meeting/molecular.json": "7c1f7ce65e25163f08b77bca50528950dfd5c25e2e3787bad41579405a7d1ebc",
+    "results/screening-integrity.json": "79d852c6cfd38113110fbd4a0d5c7f5ea1c4b69c0ea4568ad13aa08827212b78",
+    "screening/ai_decisions/v2.2/input-ledger.json": "32f3d87293a3098ac7de25e3d7a3e238c9e525bd9e8a3efe4e0e8f964b4a69b2",
+    "search/deduplication/ctgov_trials.json": "6b324da5838d5dfe1b3495b297cd7e1e3f66fc2bb1cdafb35e41093beef80d72",
+    "search/deduplication/pubmed_records.json": "30a9cf1452d9b47eb5bb355b6758e0437e0056b7d69de37e498dd35621d7efbf",
+    "verification/packet.json": "f15f9dc5be85882720fbfb2c22e38035112c8e462dd6a7edcce087660c41ea99"
+  }
+}

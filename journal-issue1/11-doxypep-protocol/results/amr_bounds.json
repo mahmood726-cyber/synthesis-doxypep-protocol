@@ -1,0 +1,37 @@
+{
+  "status": "CONDITIONAL ON ADDITIONAL DATA",
+  "analysis": "Conditional episode illustration, NOT a verified trial AMR estimate",
+  "population": "DOXYVAC modified intention-to-treat",
+  "unit": "Resistant infection episodes per 1000 mITT participants",
+  "assumption": "Every culture-positive episode was susceptibility-tested and represented among reported tetracycline-resistant cultures; episode-isolate linkage has not been established.",
+  "arms": [
+    {
+      "arm": "DoxyPEP",
+      "N": 362,
+      "G": 175,
+      "R_assumed": 28,
+      "S_assumed": 0,
+      "U_conditional": 147,
+      "lower": 77.3480662983425,
+      "upper": 483.425414364641
+    },
+    {
+      "arm": "Control",
+      "N": 183,
+      "G": 137,
+      "R_assumed": 38,
+      "S_assumed": 0,
+      "U_conditional": 99,
+      "lower": 207.650273224044,
+      "upper": 748.633879781421
+    }
+  ],
+  "conditional_difference_bounds": [
+    -671.285813483078,
+    275.775141140597
+  ],
+  "unrestricted_difference_bounds": [
+    -748.633879781421,
+    483.425414364641
+  ]
+}
