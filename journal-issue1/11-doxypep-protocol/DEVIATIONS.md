@@ -19,3 +19,6 @@ Update 23 December 2026: no new deviation. The cross-validation comparison added
 
 Not deviations: the 22 December 2026 edits changed the title, the abstract lead, the wording of section 1, Table 2, Table 4, section 6
 and the availability statements. No method, analysis choice, eligibility rule or estimand was changed.
+
+## 24 December 2026
+Editorial clarification only (cefixime wording in Background, review point N-1). No change to methods, estimands or numbers; not a protocol deviation.
