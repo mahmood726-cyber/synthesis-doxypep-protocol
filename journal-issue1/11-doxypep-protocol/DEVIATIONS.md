@@ -22,3 +22,6 @@ and the availability statements. No method, analysis choice, eligibility rule or
 
 ## 24 December 2026
 Editorial clarification only (cefixime wording in Background, review point N-1). No change to methods, estimands or numbers; not a protocol deviation.
+
+## 25 December 2026
+Editorial and wording fixes only (review points F-1 to F-3: check count and date, removal of process narration, cefixime hedge). No change to methods, estimands or numbers; not a protocol deviation.
