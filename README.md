@@ -29,7 +29,7 @@ Frozen scoring instructions: [prompt A](SCREENING-PROMPT-A-v2.2.md) and [prompt 
 
 This project has journal paper work in [journal-issue1/](journal-issue1/README.md). Read it before starting new analysis or writing. Nothing is peer reviewed or accepted. Status on 16 December 2026:
 
-- `11-doxypep-protocol`: REVISED, not gate-passed; fresh independent AI review 22 Dec: major revision (fixes applied, not re-reviewed; AI review is not peer review)
+- `11-doxypep-protocol`: REVISED, not gate-passed; fresh independent AI review 25 Dec 2026 after fixes: minor revision (AI review is not peer review; not gate-passed)
 
 Portfolio target: 40 papers at PMC flagship quality.
 <!-- journal-issue1:end -->
