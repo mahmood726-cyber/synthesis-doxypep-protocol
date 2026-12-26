@@ -1,0 +1,2 @@
+Counts are manuscript/HTML/JATS (OWNER markers: HTML and JATS may be higher where a marker is also in a field).
+11-doxypep-protocol: headings 23/23/23; tables 4/4/4; table cells 180/180/180; figures 2/2/2; legends 2/2/2; alt texts 2/2/2; references 33/33/33; refs cited 33/33/33; text pieces 284/284/284; OWNER markers 25/26/25  OK

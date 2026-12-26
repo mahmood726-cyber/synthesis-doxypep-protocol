@@ -1,0 +1,6 @@
+negative control (ISSN and article number removed): Style Checker found 2 errors
+11-doxypep-protocol: DTD valid; Style Checker ran: 0 errors, 0 warnings; journal's own check: 0 must, 4 should
+    journal should: No author has an ORCID.
+    journal should: No date of receipt is recorded.
+    journal should: No date of acceptance is recorded.
+    journal should: The PDF does not say that it is PDF/A, which PubMed Central prefers.
